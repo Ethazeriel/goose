@@ -30,7 +30,7 @@
     "fs": "^0.0.1-security",
     "googleapis": "^172.0.0",
     "helmet": "^5.0.2",
-    "jimp": "^1.6.1",
+    "jimp": "^1.7.0",
     "joi": "^17.13.9",
     "libsodium-wrappers": "^0.7.9",
     "mongodb": "^6.12.0",
